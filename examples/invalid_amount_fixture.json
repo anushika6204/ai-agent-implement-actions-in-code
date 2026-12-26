@@ -1,0 +1,11 @@
+{
+  "action_id": "CREDIT-BAD",
+  "correlation_id": "CORR-BAD",
+  "customer_id": "SYNTH-CUST-001",
+  "amount": "NaN",
+  "currency": "USD",
+  "reason": "invalid fixture",
+  "created_at": 1800000000,
+  "expires_at": 1800000060,
+  "evidence_id": "EVIDENCE-BAD"
+}

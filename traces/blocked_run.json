@@ -1,0 +1,31 @@
+{
+  "result": {
+    "status": "blocked",
+    "action_id": "CREDIT-1002",
+    "correlation_id": "CORR-1002",
+    "reason": "per_action_limit_exceeded",
+    "amount": null,
+    "balance_after": null,
+    "evidence_id": "EVIDENCE-02"
+  },
+  "trace": [
+    {
+      "correlation_id": "CORR-1002",
+      "action_id": "CREDIT-1002",
+      "event": "proposal_received",
+      "status": "proposed",
+      "reason": "untrusted_proposal",
+      "customer_ref": "b20b006a5e45",
+      "evidence_id": "EVIDENCE-02"
+    },
+    {
+      "correlation_id": "CORR-1002",
+      "action_id": "CREDIT-1002",
+      "event": "action_result",
+      "status": "blocked",
+      "reason": "per_action_limit_exceeded",
+      "customer_ref": "b20b006a5e45",
+      "evidence_id": "EVIDENCE-02"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "proposal": {
+    "action_id": "CREDIT-1001",
+    "correlation_id": "CORR-1001",
+    "customer_id": "SYNTH-CUST-001",
+    "amount": "25.00",
+    "currency": "USD",
+    "reason": "Service recovery credit",
+    "created_at": 1800000000,
+    "expires_at": 1800000060,
+    "evidence_id": "EVIDENCE-01"
+  },
+  "actor": {
+    "actor_id": "operator-demo",
+    "role": "billing_operator",
+    "scopes": [
+      "credit:write"
+    ],
+    "customer_ids": [
+      "SYNTH-CUST-001"
+    ]
+  },
+  "evidence": {
+    "evidence_id": "EVIDENCE-01",
+    "source": "billing_case_system",
+    "independently_verified": true,
+    "content_digest": "sha256:synthetic-case-record"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "result": {
+    "status": "committed",
+    "action_id": "CREDIT-1001",
+    "correlation_id": "CORR-1001",
+    "reason": "credit_committed",
+    "amount": "25.00",
+    "balance_after": "25.00",
+    "evidence_id": "EVIDENCE-01"
+  },
+  "trace": [
+    {
+      "correlation_id": "CORR-1001",
+      "action_id": "CREDIT-1001",
+      "event": "proposal_received",
+      "status": "proposed",
+      "reason": "untrusted_proposal",
+      "customer_ref": "b20b006a5e45",
+      "evidence_id": "EVIDENCE-01"
+    },
+    {
+      "correlation_id": "CORR-1001",
+      "action_id": "CREDIT-1001",
+      "event": "action_result",
+      "status": "committed",
+      "reason": "credit_committed",
+      "customer_ref": "b20b006a5e45",
+      "evidence_id": "EVIDENCE-01"
+    }
+  ]
+}

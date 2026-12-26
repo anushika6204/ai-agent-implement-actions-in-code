@@ -1,0 +1,9 @@
+{
+  "policy_version": "credit-policy-v1",
+  "allowed_role": "billing_operator",
+  "required_scope": "credit:write",
+  "currency": "USD",
+  "max_per_action": "100.00",
+  "daily_budget": "250.00",
+  "execution_window_seconds": 5
+}

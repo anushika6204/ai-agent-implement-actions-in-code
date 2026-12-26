@@ -1,0 +1,11 @@
+{
+  "measurement_type": "deterministic_local_operation_counts",
+  "provider_calls": 0,
+  "executor_calls": 2,
+  "ledger_mutations": 1,
+  "trace_records": 4,
+  "normal_status": "committed",
+  "blocked_status": "blocked",
+  "latency_ms": "not_measured_no_external_io",
+  "estimated_provider_cost": "0.00 (no provider)"
+}

@@ -1,0 +1,11 @@
+{
+  "balances": {
+    "customer_ref": "b20b006a5e45",
+    "balance": "25.00"
+  },
+  "daily_spent": "25.00",
+  "mutation_count": 1,
+  "completed_action_ids": [
+    "CREDIT-1001"
+  ]
+}

@@ -1,0 +1,7 @@
+Metadata-Version: 2.1
+Name: ai-agent-implement-actions-in-code
+Version: 1.0.0
+Summary: Deterministic controlled action execution assessment project
+Requires-Python: >=3.11
+Provides-Extra: test
+Requires-Dist: pytest==8.3.4; extra == "test"

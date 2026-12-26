@@ -1,0 +1,2 @@
+[console_scripts]
+run-action-demo = implement_actions_in_code.cli:main
