@@ -129,3 +129,17 @@ A timeout is an uncertain result, not proof of failure. `RecoveryManager.reconci
 ## Limitations and residual risk
 
 This project deliberately uses an in-memory adapter and deterministic policy. It does not prove distributed exactly-once delivery, durable atomicity across processes, identity-provider correctness, or real-world authorization. A production implementation needs a durable transactional ledger with a unique idempotency constraint, atomic budget reservation, authenticated identity claims, audited policy versions, secure key management, and operator-controlled recovery. The local deadline check cannot interrupt a blocking external provider call.
+
+
+## Browser dashboard
+
+A Streamlit dashboard is available in `dashboard.py`. It exposes tabs for action execution, policy simulation, results, redacted audit traces, and idempotent recovery. It uses the same `ActionService` engine and synthetic in-memory state; it does not connect to a live billing provider or persist data across restarts.
+
+Run locally:
+
+```powershell
+python -m pip install -r requirements.txt
+python -m streamlit run dashboard.py
+```
+
+For Render, use a Python Web Service with build command `pip install -r requirements.txt` and start command `streamlit run dashboard.py --server.address 0.0.0.0 --server.port $PORT --server.headless true`.
